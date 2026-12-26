@@ -10,6 +10,9 @@
    "security": {
     "type": "tls",
     "insecure": true,
+    "alpn": [
+     "http/1.1"
+    ],
     "sni": "wf-ca-001.windscribe.com"
    }
   },
@@ -20,7 +23,10 @@
    "protocol": "rfc",
    "security": {
     "type": "tls",
-    "insecure": true
+    "insecure": true,
+    "alpn": [
+     "http/1.1"
+    ]
    }
   },
   {
@@ -31,6 +37,9 @@
    "security": {
     "type": "tls",
     "insecure": true,
+    "alpn": [
+     "http/1.1"
+    ],
     "sni": "us-central-stc-004.windscribe.com"
    }
   },
@@ -42,6 +51,9 @@
    "security": {
     "type": "tls",
     "insecure": true,
+    "alpn": [
+     "http/1.1"
+    ],
     "sni": "ca-stc-005.windscribe.com"
    }
   },
@@ -53,6 +65,9 @@
    "security": {
     "type": "tls",
     "insecure": true,
+    "alpn": [
+     "http/1.1"
+    ],
     "sni": "us-central-stc-003.windscribe.com"
    }
   },
@@ -64,6 +79,9 @@
    "security": {
     "type": "tls",
     "insecure": true,
+    "alpn": [
+     "http/1.1"
+    ],
     "sni": "ca-stc-006.windscribe.com"
    }
   },
@@ -74,7 +92,10 @@
    "protocol": "rfc",
    "security": {
     "type": "tls",
-    "insecure": true
+    "insecure": true,
+    "alpn": [
+     "http/1.1"
+    ]
    }
   },
   {
@@ -85,6 +106,9 @@
    "security": {
     "type": "tls",
     "insecure": true,
+    "alpn": [
+     "http/1.1"
+    ],
     "sni": "id-010.windscribe.com"
    }
   },
@@ -96,6 +120,9 @@
    "security": {
     "type": "tls",
     "insecure": true,
+    "alpn": [
+     "http/1.1"
+    ],
     "sni": "id-009.windscribe.com"
    }
   },
@@ -107,6 +134,9 @@
    "security": {
     "type": "tls",
     "insecure": true,
+    "alpn": [
+     "http/1.1"
+    ],
     "sni": "wf-ca-002.windscribe.com"
    }
   },
@@ -118,6 +148,9 @@
    "security": {
     "type": "tls",
     "insecure": true,
+    "alpn": [
+     "http/1.1"
+    ],
     "sni": "cy-006.windscribe.com"
    }
   },
@@ -129,6 +162,9 @@
    "security": {
     "type": "tls",
     "insecure": true,
+    "alpn": [
+     "http/1.1"
+    ],
     "sni": "al-005.windscribe.com"
    }
   },
@@ -140,6 +176,9 @@
    "security": {
     "type": "tls",
     "insecure": true,
+    "alpn": [
+     "http/1.1"
+    ],
     "sni": "za-001.windscribe.com"
    }
   },
@@ -151,6 +190,9 @@
    "security": {
     "type": "tls",
     "insecure": true,
+    "alpn": [
+     "http/1.1"
+    ],
     "sni": "za-003.windscribe.com"
    }
   },
@@ -162,6 +204,9 @@
    "security": {
     "type": "tls",
     "insecure": true,
+    "alpn": [
+     "http/1.1"
+    ],
     "sni": "al-004.windscribe.com"
    }
   },
