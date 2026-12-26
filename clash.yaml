@@ -4,21 +4,7 @@ mode: rule
 log-level: info
 ipv6: true
 proxies:
-- name: 加拿大01
-  port: 443
-  server: 206.223.161.47
-  skip-cert-verify: true
-  tls: true
-  type: http
-  sni: wf-ca-001.windscribe.com
-  servername: wf-ca-001.windscribe.com
 - name: 美国01
-  port: 443
-  server: 24.225.10.211
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 美国02
   port: 443
   server: 12.202.180.10
   skip-cert-verify: true
@@ -26,7 +12,7 @@ proxies:
   type: http
   sni: us-central-stc-004.windscribe.com
   servername: us-central-stc-004.windscribe.com
-- name: 加拿大02
+- name: 加拿大01
   port: 443
   server: 206.223.183.16
   skip-cert-verify: true
@@ -34,7 +20,15 @@ proxies:
   type: http
   sni: ca-stc-005.windscribe.com
   servername: ca-stc-005.windscribe.com
-- name: 美国03
+- name: 加拿大02
+  port: 443
+  server: 206.223.183.21
+  skip-cert-verify: true
+  tls: true
+  type: http
+  sni: ca-stc-006.windscribe.com
+  servername: ca-stc-006.windscribe.com
+- name: 美国02
   port: 443
   server: 12.221.146.147
   skip-cert-verify: true
@@ -44,42 +38,18 @@ proxies:
   servername: us-central-stc-003.windscribe.com
 - name: 加拿大03
   port: 443
-  server: 206.223.183.21
-  skip-cert-verify: true
-  tls: true
-  type: http
-  sni: ca-stc-006.windscribe.com
-  servername: ca-stc-006.windscribe.com
-- name: 德国01
-  port: 443
-  server: 176.94.74.21
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 印尼01
-  port: 443
-  server: 103.87.68.146
-  skip-cert-verify: true
-  tls: true
-  type: http
-  sni: id-010.windscribe.com
-  servername: id-010.windscribe.com
-- name: 印尼02
-  port: 443
-  server: 103.87.68.50
-  skip-cert-verify: true
-  tls: true
-  type: http
-  sni: id-009.windscribe.com
-  servername: id-009.windscribe.com
-- name: 加拿大04
-  port: 443
   server: 206.223.183.13
   skip-cert-verify: true
   tls: true
   type: http
   sni: wf-ca-002.windscribe.com
   servername: wf-ca-002.windscribe.com
+- name: 德国01
+  port: 443
+  server: 176.94.74.21
+  skip-cert-verify: true
+  tls: true
+  type: http
 - name: 塞浦路斯01
   port: 443
   server: 213.207.130.34
@@ -88,7 +58,45 @@ proxies:
   type: http
   sni: cy-006.windscribe.com
   servername: cy-006.windscribe.com
+- name: 加拿大04
+  port: 443
+  server: 206.223.161.47
+  skip-cert-verify: true
+  tls: true
+  type: http
+  sni: wf-ca-001.windscribe.com
+  servername: wf-ca-001.windscribe.com
+- name: 美国03
+  port: 443
+  server: 24.225.10.211
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 印尼01
+  port: 443
+  server: 103.87.68.50
+  skip-cert-verify: true
+  tls: true
+  type: http
+  sni: id-009.windscribe.com
+  servername: id-009.windscribe.com
+- name: 印尼02
+  port: 443
+  server: 103.87.68.146
+  skip-cert-verify: true
+  tls: true
+  type: http
+  sni: id-010.windscribe.com
+  servername: id-010.windscribe.com
 - name: 阿尔巴尼亚01
+  port: 443
+  server: 87.120.103.226
+  skip-cert-verify: true
+  tls: true
+  type: http
+  sni: al-004.windscribe.com
+  servername: al-004.windscribe.com
+- name: 阿尔巴尼亚02
   port: 443
   server: 87.120.103.242
   skip-cert-verify: true
@@ -96,6 +104,27 @@ proxies:
   type: http
   sni: al-005.windscribe.com
   servername: al-005.windscribe.com
+- name: 墨西哥01
+  port: 999
+  server: 45.174.243.160
+  tls: false
+  type: http
+- name: 马来西亚01
+  port: 443
+  server: 58.26.247.226
+  skip-cert-verify: true
+  tls: true
+  type: http
+  sni: portal.pkps.gov.my
+  servername: portal.pkps.gov.my
+- name: 印度01
+  port: 443
+  server: 161.248.64.25
+  skip-cert-verify: true
+  tls: true
+  type: http
+  sni: '*.bhubaneswar.me'
+  servername: '*.bhubaneswar.me'
 - name: 南非01
   port: 443
   server: 197.242.155.133
@@ -112,14 +141,34 @@ proxies:
   type: http
   sni: za-003.windscribe.com
   servername: za-003.windscribe.com
-- name: 阿尔巴尼亚02
+- name: 南非03
   port: 443
-  server: 87.120.103.226
+  server: 197.242.159.23
   skip-cert-verify: true
   tls: true
   type: http
-  sni: al-004.windscribe.com
-  servername: al-004.windscribe.com
+  sni: za-006.windscribe.com
+  servername: za-006.windscribe.com
+- name: 阿根廷01
+  port: 999
+  server: 177.136.86.113
+  tls: false
+  type: http
+- name: 未知地区01
+  port: 8080
+  server: 154.73.28.161
+  tls: false
+  type: http
+- name: 哥伦比亚01
+  port: 8081
+  server: 181.62.249.189
+  tls: false
+  type: http
+- name: 泰国01
+  port: 80
+  server: 1.4.141.68
+  tls: false
+  type: http
 - cipher: aes-256-gcm
   name: 美国04
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -132,21 +181,29 @@ proxy-groups:
   type: select
   proxies:
   - 自动选择
-  - 加拿大01
   - 美国01
-  - 美国02
+  - 加拿大01
   - 加拿大02
-  - 美国03
+  - 美国02
   - 加拿大03
   - 德国01
+  - 塞浦路斯01
+  - 加拿大04
+  - 美国03
   - 印尼01
   - 印尼02
-  - 加拿大04
-  - 塞浦路斯01
   - 阿尔巴尼亚01
+  - 阿尔巴尼亚02
+  - 墨西哥01
+  - 马来西亚01
+  - 印度01
   - 南非01
   - 南非02
-  - 阿尔巴尼亚02
+  - 南非03
+  - 阿根廷01
+  - 未知地区01
+  - 哥伦比亚01
+  - 泰国01
   - 美国04
 - name: 自动选择
   type: url-test
@@ -154,21 +211,29 @@ proxy-groups:
   interval: 300
   tolerance: 50
   proxies:
-  - 加拿大01
   - 美国01
-  - 美国02
+  - 加拿大01
   - 加拿大02
-  - 美国03
+  - 美国02
   - 加拿大03
   - 德国01
+  - 塞浦路斯01
+  - 加拿大04
+  - 美国03
   - 印尼01
   - 印尼02
-  - 加拿大04
-  - 塞浦路斯01
   - 阿尔巴尼亚01
+  - 阿尔巴尼亚02
+  - 墨西哥01
+  - 马来西亚01
+  - 印度01
   - 南非01
   - 南非02
-  - 阿尔巴尼亚02
+  - 南非03
+  - 阿根廷01
+  - 未知地区01
+  - 哥伦比亚01
+  - 泰国01
   - 美国04
 rules:
 - GEOIP,CN,DIRECT
