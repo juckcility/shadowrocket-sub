@@ -3,95 +3,6 @@
  "name": "住宅原生节点",
  "proxies": [
   {
-   "name": "加拿大01",
-   "server": "206.223.161.47",
-   "port": 443,
-   "protocol": "rfc",
-   "security": {
-    "type": "tls",
-    "insecure": true,
-    "alpn": [
-     "http/1.1"
-    ],
-    "fingerprint": "plain",
-    "sni": "wf-ca-001.windscribe.com"
-   }
-  },
-  {
-   "name": "美国01",
-   "server": "24.225.10.211",
-   "port": 443,
-   "protocol": "rfc",
-   "security": {
-    "type": "tls",
-    "insecure": true,
-    "alpn": [
-     "http/1.1"
-    ],
-    "fingerprint": "plain"
-   }
-  },
-  {
-   "name": "美国02",
-   "server": "12.202.180.10",
-   "port": 443,
-   "protocol": "rfc",
-   "security": {
-    "type": "tls",
-    "insecure": true,
-    "alpn": [
-     "http/1.1"
-    ],
-    "fingerprint": "plain",
-    "sni": "us-central-stc-004.windscribe.com"
-   }
-  },
-  {
-   "name": "加拿大02",
-   "server": "206.223.183.16",
-   "port": 443,
-   "protocol": "rfc",
-   "security": {
-    "type": "tls",
-    "insecure": true,
-    "alpn": [
-     "http/1.1"
-    ],
-    "fingerprint": "plain",
-    "sni": "ca-stc-005.windscribe.com"
-   }
-  },
-  {
-   "name": "美国03",
-   "server": "12.221.146.147",
-   "port": 443,
-   "protocol": "rfc",
-   "security": {
-    "type": "tls",
-    "insecure": true,
-    "alpn": [
-     "http/1.1"
-    ],
-    "fingerprint": "plain",
-    "sni": "us-central-stc-003.windscribe.com"
-   }
-  },
-  {
-   "name": "加拿大03",
-   "server": "206.223.183.21",
-   "port": 443,
-   "protocol": "rfc",
-   "security": {
-    "type": "tls",
-    "insecure": true,
-    "alpn": [
-     "http/1.1"
-    ],
-    "fingerprint": "plain",
-    "sni": "ca-stc-006.windscribe.com"
-   }
-  },
-  {
    "name": "德国01",
    "server": "176.94.74.21",
    "port": 443,
@@ -106,8 +17,8 @@
    }
   },
   {
-   "name": "印尼01",
-   "server": "103.87.68.146",
+   "name": "美国03",
+   "server": "24.225.10.211",
    "port": 443,
    "protocol": "rfc",
    "security": {
@@ -116,13 +27,19 @@
     "alpn": [
      "http/1.1"
     ],
-    "fingerprint": "plain",
-    "sni": "id-010.windscribe.com"
+    "fingerprint": "plain"
    }
   },
   {
-   "name": "印尼02",
-   "server": "103.87.68.50",
+   "name": "墨西哥01",
+   "server": "45.174.243.160",
+   "port": 999,
+   "protocol": "rfc",
+   "security": "none"
+  },
+  {
+   "name": "马来西亚01",
+   "server": "58.26.247.226",
    "port": 443,
    "protocol": "rfc",
    "security": {
@@ -132,12 +49,12 @@
      "http/1.1"
     ],
     "fingerprint": "plain",
-    "sni": "id-009.windscribe.com"
+    "sni": "portal.pkps.gov.my"
    }
   },
   {
-   "name": "加拿大04",
-   "server": "206.223.183.13",
+   "name": "印度01",
+   "server": "161.248.64.25",
    "port": 443,
    "protocol": "rfc",
    "security": {
@@ -147,83 +64,36 @@
      "http/1.1"
     ],
     "fingerprint": "plain",
-    "sni": "wf-ca-002.windscribe.com"
+    "sni": "*.bhubaneswar.me"
    }
   },
   {
-   "name": "塞浦路斯01",
-   "server": "213.207.130.34",
-   "port": 443,
+   "name": "阿根廷01",
+   "server": "177.136.86.113",
+   "port": 999,
    "protocol": "rfc",
-   "security": {
-    "type": "tls",
-    "insecure": true,
-    "alpn": [
-     "http/1.1"
-    ],
-    "fingerprint": "plain",
-    "sni": "cy-006.windscribe.com"
-   }
+   "security": "none"
   },
   {
-   "name": "阿尔巴尼亚01",
-   "server": "87.120.103.242",
-   "port": 443,
+   "name": "未知地区01",
+   "server": "154.73.28.161",
+   "port": 8080,
    "protocol": "rfc",
-   "security": {
-    "type": "tls",
-    "insecure": true,
-    "alpn": [
-     "http/1.1"
-    ],
-    "fingerprint": "plain",
-    "sni": "al-005.windscribe.com"
-   }
+   "security": "none"
   },
   {
-   "name": "南非01",
-   "server": "197.242.155.133",
-   "port": 443,
+   "name": "哥伦比亚01",
+   "server": "181.62.249.189",
+   "port": 8081,
    "protocol": "rfc",
-   "security": {
-    "type": "tls",
-    "insecure": true,
-    "alpn": [
-     "http/1.1"
-    ],
-    "fingerprint": "plain",
-    "sni": "za-001.windscribe.com"
-   }
+   "security": "none"
   },
   {
-   "name": "南非02",
-   "server": "197.242.155.197",
-   "port": 443,
+   "name": "泰国01",
+   "server": "1.4.141.68",
+   "port": 80,
    "protocol": "rfc",
-   "security": {
-    "type": "tls",
-    "insecure": true,
-    "alpn": [
-     "http/1.1"
-    ],
-    "fingerprint": "plain",
-    "sni": "za-003.windscribe.com"
-   }
-  },
-  {
-   "name": "阿尔巴尼亚02",
-   "server": "87.120.103.226",
-   "port": 443,
-   "protocol": "rfc",
-   "security": {
-    "type": "tls",
-    "insecure": true,
-    "alpn": [
-     "http/1.1"
-    ],
-    "fingerprint": "plain",
-    "sni": "al-004.windscribe.com"
-   }
+   "security": "none"
   },
   {
    "name": "美国04",
