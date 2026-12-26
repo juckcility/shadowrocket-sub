@@ -13,6 +13,7 @@
     "alpn": [
      "http/1.1"
     ],
+    "fingerprint": "plain",
     "sni": "wf-ca-001.windscribe.com"
    }
   },
@@ -26,7 +27,8 @@
     "insecure": true,
     "alpn": [
      "http/1.1"
-    ]
+    ],
+    "fingerprint": "plain"
    }
   },
   {
@@ -40,6 +42,7 @@
     "alpn": [
      "http/1.1"
     ],
+    "fingerprint": "plain",
     "sni": "us-central-stc-004.windscribe.com"
    }
   },
@@ -54,6 +57,7 @@
     "alpn": [
      "http/1.1"
     ],
+    "fingerprint": "plain",
     "sni": "ca-stc-005.windscribe.com"
    }
   },
@@ -68,6 +72,7 @@
     "alpn": [
      "http/1.1"
     ],
+    "fingerprint": "plain",
     "sni": "us-central-stc-003.windscribe.com"
    }
   },
@@ -82,6 +87,7 @@
     "alpn": [
      "http/1.1"
     ],
+    "fingerprint": "plain",
     "sni": "ca-stc-006.windscribe.com"
    }
   },
@@ -95,7 +101,8 @@
     "insecure": true,
     "alpn": [
      "http/1.1"
-    ]
+    ],
+    "fingerprint": "plain"
    }
   },
   {
@@ -109,6 +116,7 @@
     "alpn": [
      "http/1.1"
     ],
+    "fingerprint": "plain",
     "sni": "id-010.windscribe.com"
    }
   },
@@ -123,6 +131,7 @@
     "alpn": [
      "http/1.1"
     ],
+    "fingerprint": "plain",
     "sni": "id-009.windscribe.com"
    }
   },
@@ -137,6 +146,7 @@
     "alpn": [
      "http/1.1"
     ],
+    "fingerprint": "plain",
     "sni": "wf-ca-002.windscribe.com"
    }
   },
@@ -151,6 +161,7 @@
     "alpn": [
      "http/1.1"
     ],
+    "fingerprint": "plain",
     "sni": "cy-006.windscribe.com"
    }
   },
@@ -165,6 +176,7 @@
     "alpn": [
      "http/1.1"
     ],
+    "fingerprint": "plain",
     "sni": "al-005.windscribe.com"
    }
   },
@@ -179,6 +191,7 @@
     "alpn": [
      "http/1.1"
     ],
+    "fingerprint": "plain",
     "sni": "za-001.windscribe.com"
    }
   },
@@ -193,6 +206,7 @@
     "alpn": [
      "http/1.1"
     ],
+    "fingerprint": "plain",
     "sni": "za-003.windscribe.com"
    }
   },
@@ -207,6 +221,7 @@
     "alpn": [
      "http/1.1"
     ],
+    "fingerprint": "plain",
     "sni": "al-004.windscribe.com"
    }
   },
