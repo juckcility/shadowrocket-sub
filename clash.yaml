@@ -11,6 +11,7 @@ proxies:
   tls: true
   type: http
   sni: wf-ca-001.windscribe.com
+  servername: wf-ca-001.windscribe.com
 - name: 美国01
   port: 443
   server: 24.225.10.211
@@ -24,6 +25,7 @@ proxies:
   tls: true
   type: http
   sni: us-central-stc-004.windscribe.com
+  servername: us-central-stc-004.windscribe.com
 - name: 加拿大02
   port: 443
   server: 206.223.183.16
@@ -31,6 +33,7 @@ proxies:
   tls: true
   type: http
   sni: ca-stc-005.windscribe.com
+  servername: ca-stc-005.windscribe.com
 - name: 美国03
   port: 443
   server: 12.221.146.147
@@ -38,6 +41,7 @@ proxies:
   tls: true
   type: http
   sni: us-central-stc-003.windscribe.com
+  servername: us-central-stc-003.windscribe.com
 - name: 加拿大03
   port: 443
   server: 206.223.183.21
@@ -45,6 +49,7 @@ proxies:
   tls: true
   type: http
   sni: ca-stc-006.windscribe.com
+  servername: ca-stc-006.windscribe.com
 - name: 德国01
   port: 443
   server: 176.94.74.21
@@ -58,6 +63,7 @@ proxies:
   tls: true
   type: http
   sni: id-010.windscribe.com
+  servername: id-010.windscribe.com
 - name: 印尼02
   port: 443
   server: 103.87.68.50
@@ -65,6 +71,7 @@ proxies:
   tls: true
   type: http
   sni: id-009.windscribe.com
+  servername: id-009.windscribe.com
 - name: 加拿大04
   port: 443
   server: 206.223.183.13
@@ -72,6 +79,7 @@ proxies:
   tls: true
   type: http
   sni: wf-ca-002.windscribe.com
+  servername: wf-ca-002.windscribe.com
 - name: 塞浦路斯01
   port: 443
   server: 213.207.130.34
@@ -79,6 +87,7 @@ proxies:
   tls: true
   type: http
   sni: cy-006.windscribe.com
+  servername: cy-006.windscribe.com
 - name: 阿尔巴尼亚01
   port: 443
   server: 87.120.103.242
@@ -86,6 +95,7 @@ proxies:
   tls: true
   type: http
   sni: al-005.windscribe.com
+  servername: al-005.windscribe.com
 - name: 南非01
   port: 443
   server: 197.242.155.133
@@ -93,6 +103,7 @@ proxies:
   tls: true
   type: http
   sni: za-001.windscribe.com
+  servername: za-001.windscribe.com
 - name: 南非02
   port: 443
   server: 197.242.155.197
@@ -100,6 +111,7 @@ proxies:
   tls: true
   type: http
   sni: za-003.windscribe.com
+  servername: za-003.windscribe.com
 - name: 阿尔巴尼亚02
   port: 443
   server: 87.120.103.226
@@ -107,6 +119,7 @@ proxies:
   tls: true
   type: http
   sni: al-004.windscribe.com
+  servername: al-004.windscribe.com
 - cipher: aes-256-gcm
   name: 美国04
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
